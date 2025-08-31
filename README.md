@@ -1,4 +1,4 @@
-# Uber Clone - Frontend Only
+# TripNinjha Ai - Frontend Only
 
 This is a standalone frontend version of the Uber clone application with all backend logic removed and replaced with mock data.
 
